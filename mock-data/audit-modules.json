@@ -1,0 +1,128 @@
+[
+  {
+    "id": "ai_visibility",
+    "name": "AI Visibility",
+    "score": 72,
+    "summary": "Measures how frequently and prominently the brand appears in AI-generated answers for relevant category and product queries.",
+    "issues": [
+      {
+        "id": "ai_vis_1",
+        "title": "Low category-level visibility",
+        "description": "The brand is rarely mentioned in AI responses for high-intent category queries.",
+        "severity": "medium"
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "ai_vis_rec_1",
+        "text": "Publish authoritative content that directly answers common category-level questions."
+      }
+    ]
+  },
+  {
+    "id": "eeat",
+    "name": "EEAT (Experience, Expertise, Authority, Trust)",
+    "score": 65,
+    "summary": "Evaluates whether AI systems perceive the brand as credible, authoritative, and trustworthy.",
+    "issues": [
+      {
+        "id": "eeat_1",
+        "title": "Weak expert attribution",
+        "description": "Content lacks clear authorship and expert credentials, reducing perceived trustworthiness.",
+        "severity": "high"
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "eeat_rec_1",
+        "text": "Add expert author bios and reference authoritative sources across key content pages."
+      }
+    ]
+  },
+  {
+    "id": "brand_consistency",
+    "name": "Brand Consistency",
+    "score": 78,
+    "summary": "Checks whether the brand’s positioning and messaging are consistent across AI-visible sources.",
+    "issues": [
+      {
+        "id": "bc_1",
+        "title": "Inconsistent positioning",
+        "description": "AI sources describe the brand differently across platforms, leading to confusion.",
+        "severity": "low"
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "bc_rec_1",
+        "text": "Align brand messaging across website content, profiles, and third-party references."
+      }
+    ]
+  },
+  {
+    "id": "non_branded_discovery",
+    "name": "Non-Branded Discovery",
+    "score": 58,
+    "summary": "Assesses whether users can discover the brand through generic, non-branded AI queries.",
+    "issues": [
+      {
+        "id": "nbd_1",
+        "title": "Limited presence in generic queries",
+        "description": "The brand does not appear in AI answers for problem-based or solution-oriented prompts.",
+        "severity": "medium"
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "nbd_rec_1",
+        "text": "Create content targeting problem statements and use cases rather than brand terms."
+      }
+    ]
+  },
+  {
+    "id": "content_authority",
+    "name": "Content Authority",
+    "score": 70,
+    "summary": "Measures the depth, quality, and topical authority of the brand’s content ecosystem.",
+    "issues": [
+      {
+        "id": "ca_1",
+        "title": "Thin content in key topics",
+        "description": "Several important topics lack comprehensive, in-depth coverage.",
+        "severity": "medium"
+      }
+    ],
+    "recommendations": [
+      {
+        "id": "ca_rec_1",
+        "text": "Invest in long-form, expert-driven content covering core industry topics."
+      }
+    ]
+  },
+  {
+    "id": "reputation_sentiment",
+    "name": "Reputation & Sentiment",
+    "score": 82,
+    "summary": "Analyzes public sentiment and reputation signals associated with the brand in AI outputs.",
+    "issues": [],
+    "recommendations": [
+      {
+        "id": "rs_rec_1",
+        "text": "Continue monitoring reviews and community discussions to maintain positive sentiment."
+      }
+    ]
+  },
+  {
+    "id": "ai_risk_hallucination",
+    "name": "AI Risk & Hallucination",
+    "score": 90,
+    "summary": "Identifies incorrect, misleading, or risky information AI systems may generate about the brand.",
+    "issues": [],
+    "recommendations": [
+      {
+        "id": "ai_risk_rec_1",
+        "text": "Regularly audit AI-generated answers to detect and correct factual inaccuracies."
+      }
+    ]
+  }
+]

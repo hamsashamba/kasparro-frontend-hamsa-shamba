@@ -1,0 +1,12 @@
+[
+  {
+    "id": "brand_1",
+    "name": "Acme Nutrition",
+    "industry": "Health & Wellness"
+  },
+  {
+    "id": "brand_2",
+    "name": "GlowCare",
+    "industry": "Skincare"
+  }
+]
