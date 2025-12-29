@@ -15,24 +15,34 @@ export default function DashboardContent({
   const { selectedBrand } = useBrand();
 
   return (
-    <div className="space-y-6">
-      {/* Brand Context */}
-      <div>
-        <p className="text-xs font-medium tracking-wide text-white/50">
-          Active Brand
-        </p>
-        <p className="text-sm font-semibold text-white">
-          {selectedBrand?.name}
-        </p>
+    <div className="space-y-8">
+      {/* Header / Context */}
+      <div
+        className="
+          flex flex-col gap-4
+          sm:flex-row sm:items-end sm:justify-between
+        "
+      >
+        <div>
+          <p className="text-xs font-medium tracking-wide text-white/50">
+            Active Brand
+          </p>
+          <p className="text-sm font-semibold text-white">
+            {selectedBrand?.name}
+          </p>
+        </div>
+
+        {/* Brand Selector */}
+        <BrandSelector />
       </div>
 
-      {/* Brand Selector */}
-      <BrandSelector />
+      {/* Divider */}
+      <div className="h-px bg-white/10" />
 
       {/* Score Grid */}
       <div
         className="
-          mt-6 grid grid-cols-1 gap-4
+          grid grid-cols-1 gap-4
           sm:grid-cols-2 lg:grid-cols-4
         "
       >

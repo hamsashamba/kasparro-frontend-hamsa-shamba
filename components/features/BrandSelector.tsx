@@ -6,12 +6,12 @@ export default function BrandSelector() {
   const { brands, selectedBrand, setSelectedBrandId } = useBrand();
 
   return (
-    <div className="mb-6">
+    <div className="mb-6 max-w-sm">
       <label className="block text-xs font-medium tracking-wide text-white/60">
         Selected Brand
       </label>
 
-      <div className="relative mt-1">
+      <div className="relative mt-2">
         <select
           className="
             w-full appearance-none
@@ -20,8 +20,11 @@ export default function BrandSelector() {
             px-4 py-2.5 pr-10
             text-sm text-white
             shadow-sm
-            transition
-            focus:outline-none focus:ring-2 focus:ring-[#7c4dff]/40
+            transition-colors
+            focus:outline-none
+            focus:border-[#7c4dff]/60
+            focus:ring-2 focus:ring-[#7c4dff]/30
+            hover:bg-white/10
           "
           value={selectedBrand?.id ?? ""}
           onChange={(e) => setSelectedBrandId(e.target.value)}
@@ -37,8 +40,8 @@ export default function BrandSelector() {
           ))}
         </select>
 
-        {/* Dropdown chevron */}
-        <span className="pointer-events-none absolute inset-y-0 right-3 flex items-center text-white/50">
+        {/* Chevron */}
+        <span className="pointer-events-none absolute inset-y-0 right-3 flex items-center text-white/50 text-sm">
           ▾
         </span>
       </div>

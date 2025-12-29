@@ -28,7 +28,7 @@ export default function AppLayout({ children }: AppLayoutProps) {
             Kasparro
           </Link>
 
-          <nav className="flex gap-2 text-sm">
+          <nav className="ml-auto flex gap-2 text-sm">
             {navItems.map((item) => {
               const isActive = pathname === item.href;
 
@@ -49,6 +49,18 @@ export default function AppLayout({ children }: AppLayoutProps) {
                 </Link>
               );
             })}
+             <button
+              type="button"
+              className="
+                ml-2 rounded-xl border border-white/20
+                px-4 py-1.5 text-sm
+                text-white/80
+                transition
+                hover:bg-white/10 hover:text-white
+              "
+            >
+              Logout
+            </button>
           </nav>
         </div>
       </header>
